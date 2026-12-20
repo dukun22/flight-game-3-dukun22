@@ -1,0 +1,32 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #050914 radial-gradient(1200px 500px at 50% 30%, #12264d 0%, #050914 70%);
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#game {
+  display: block;
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65);
+  touch-action: none;
+  cursor: crosshair;
+  border-radius: 6px;
+  background: #050914;
+}
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
